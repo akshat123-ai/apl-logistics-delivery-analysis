@@ -1,0 +1,5 @@
+Shipping Mode,valid_order_volume,on_time_deliveries,on_time_delivery_rate_pct,late_delivery_risk_ratio_pct,average_delay_gap_days,volume_share_pct,volume_weighted_on_time_contribution_pct
+Standard Class,79340,47852,60.312579,39.687421,-0.009478,59.684202,35.997081
+Same Day,7198,3754,52.153376,47.846624,0.478466,5.414758,2.823979
+Second Class,25789,5272,20.442824,79.557176,1.976036,19.399998,3.965908
+First Class,20606,0,0.000000,100.000000,1.000000,15.501042,0.000000

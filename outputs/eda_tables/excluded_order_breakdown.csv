@@ -1,0 +1,4 @@
+Order Status,excluded_order_count,share_of_total_orders_pct,share_of_excluded_orders_pct
+PENDING_PAYMENT,39832,22.065267,83.705291
+SUSPECTED_FRAUD,4062,2.250179,8.536124
+CANCELED,3692,2.045214,7.758584

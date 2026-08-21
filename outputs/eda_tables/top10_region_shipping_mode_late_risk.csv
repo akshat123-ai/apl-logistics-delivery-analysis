@@ -1,0 +1,11 @@
+Order Region,Shipping Mode,valid_order_volume,late_delivery_risk_ratio_pct,average_delay_gap_days,volume_share_pct,volume_weighted_late_risk_contribution_pct
+Central America,Standard Class,12758,39.614360,-0.005565,9.597316,3.801915
+Western Europe,Standard Class,11545,40.043309,-0.025206,8.684826,3.477692
+Central America,First Class,3277,100.000000,1.000000,2.465152,2.465152
+Central America,Second Class,4004,79.270729,1.977772,3.012044,2.387669
+Western Europe,Second Class,3906,81.157194,2.043779,2.938322,2.384660
+Western Europe,First Class,3134,100.000000,1.000000,2.357579,2.357579
+South America,Standard Class,6581,39.203768,-0.023249,4.950614,1.940827
+Oceania,Standard Class,4492,40.494212,0.029831,3.379146,1.368358
+Southeast Asia,Standard Class,4164,41.618636,0.021854,3.132405,1.303664
+South America,First Class,1695,100.000000,1.000000,1.275078,1.275078

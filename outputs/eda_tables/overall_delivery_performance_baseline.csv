@@ -1,0 +1,4 @@
+delay_class,order_count,share_of_valid_orders_pct,on_time_delivery_rate_pct,late_delivery_risk_ratio_pct,average_delay_delayed_orders_only_days,average_delay_all_valid_orders_days
+Early,32004,24.075286,42.786968,57.213032,1.608520,0.558612
+On-time,24874,18.711682,42.786968,57.213032,1.608520,0.558612
+Delayed,76055,57.213032,42.786968,57.213032,1.608520,0.558612

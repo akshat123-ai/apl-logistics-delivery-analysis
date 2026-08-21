@@ -1,0 +1,4 @@
+business_metric,not_late_mean,late_risk_mean,late_minus_not_late,percent_difference_vs_not_late,direction
+Order Item Profit Ratio,0.122333,0.120759,-0.001574,-1.286516,Lower for late-risk orders
+Benefit per order,22.579495,22.067370,-0.512125,-2.268098,Lower for late-risk orders
+Sales,204.507762,203.480890,-1.026872,-0.502119,Lower for late-risk orders

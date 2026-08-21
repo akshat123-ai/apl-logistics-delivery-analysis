@@ -1,0 +1,21 @@
+# APL Logistics EDA findings (Stage 2)
+
+- Scope: delivery-performance findings are computed on valid orders only (`is_valid_order == True`) unless explicitly labelled all-orders context.
+- Valid-orders-only baseline: 132,933 of 180,519 orders (73.64%) were eligible for delivery KPIs; 47,586 non-valid orders were excluded. [eda_tables/overall_delivery_performance_baseline.csv; eda_tables/excluded_order_breakdown.csv]
+- Valid-orders-only: 76,055 orders (57.21%) were Delayed; 24,874 (18.71%) were exactly On-time; 32,004 (24.08%) were Early. [eda_tables/overall_delivery_performance_baseline.csv]
+- Valid-orders-only: on-time delivery rate (met schedule, including Early) was 42.79%; late delivery risk ratio was 57.21%. [eda_tables/overall_delivery_performance_baseline.csv]
+- Valid-orders-only: delay_gap mean was 0.56 days and median was 1.00 days. [eda_tables/delay_gap_summary_stats.csv]
+- Valid-orders-only: Standard Class had the highest on-time delivery rate (60.31%, n=79,340); First Class had the lowest (0.00%, n=20,606). [eda_tables/shipping_mode_efficiency_index.csv]
+- Valid-orders-only: South Of Usa had the highest regional late-risk ratio (60.10%, n=2,942). [eda_tables/order_region_delivery_performance.csv]
+- Valid-orders-only: Usca had the highest market late-risk ratio (57.84%, n=19,185). [eda_tables/market_delivery_performance.csv]
+- Valid-orders-only: Home Office had the highest customer-segment late-risk ratio (57.63%, n=23,717). [eda_tables/customer_segment_delivery_performance.csv]
+- Valid-orders-only, top-15 countries by volume: Alemania had the highest late-risk ratio (59.18%, n=7,082). [eda_tables/order_country_top15_delivery_performance.csv]
+- Valid-orders-only: Central America / Standard Class had the largest volume-weighted late-risk contribution (3.80% of all valid orders; risk rate 39.61%, n=12,758). [eda_tables/top10_region_shipping_mode_late_risk.csv]
+- Valid-orders-only: late-risk orders had mean Order Item Profit Ratio of 0.1208 versus 0.1223 for not-late orders (0.0016 lower; 1.29% difference). [eda_tables/business_outcomes_late_risk_comparison.csv]
+- Valid-orders-only: late-risk orders had mean Benefit per order of 22.07 versus 22.58 for not-late orders (0.51 lower; 2.27% difference). [eda_tables/business_outcomes_late_risk_comparison.csv]
+- Valid-orders-only: late-risk orders had mean Sales of 203.48 versus 204.51 for not-late orders (1.03 lower; 0.50% difference). [eda_tables/business_outcomes_late_risk_comparison.csv]
+- All-orders context: PENDING_PAYMENT accounted for 39,832 excluded orders (22.07% of total volume; 83.71% of excluded orders). [eda_tables/excluded_order_breakdown.csv]
+- All-orders context: SUSPECTED_FRAUD accounted for 4,062 excluded orders (2.25% of total volume; 8.54% of excluded orders). [eda_tables/excluded_order_breakdown.csv]
+- All-orders context: CANCELED accounted for 3,692 excluded orders (2.05% of total volume; 7.76% of excluded orders). [eda_tables/excluded_order_breakdown.csv]
+- Filter sanity check: valid-orders-only KPI on-time delivery rate was 42.79% versus 42.72% on an all-orders unfiltered reference, a 0.07-percentage-point increase after filtering. This confirms delivery KPIs are not using all orders. [eda_tables/on_time_rate_filter_sanity_check.csv]
+- Time-trend analysis was not performed: the available dataset has no date or timestamp column. [outputs/data_quality_report.md]

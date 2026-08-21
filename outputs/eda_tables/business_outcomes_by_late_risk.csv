@@ -1,0 +1,3 @@
+Late_delivery_risk,valid_order_volume,Order Item Profit Ratio_mean,Benefit per order_mean,Sales_mean,Order Item Profit Ratio_median,Benefit per order_median,Sales_median,late_risk_group
+0,56878,0.122333,22.579495,204.507762,0.270000,31.670000,199.920000,Late risk = 0
+1,76055,0.120759,22.067370,203.480890,0.270000,31.480000,199.920000,Late risk = 1

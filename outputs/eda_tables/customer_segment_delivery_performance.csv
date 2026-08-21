@@ -1,0 +1,4 @@
+Customer Segment,valid_order_volume,early_orders,on_time_orders,delayed_orders,on_time_or_early_orders,average_delay_gap_days,median_delay_gap_days,late_delivery_risk_ratio_pct,share_of_valid_orders_pct,on_time_delivery_rate_pct
+Consumer,68648,16325,13055,39268,29380,0.560016,1.000000,57.201958,51.641052,42.798042
+Corporate,40568,9971,7479,23118,17450,0.546786,1.000000,56.985802,30.517629,43.014198
+Home Office,23717,5708,4340,13669,10048,0.574778,1.000000,57.633765,17.841319,42.366235

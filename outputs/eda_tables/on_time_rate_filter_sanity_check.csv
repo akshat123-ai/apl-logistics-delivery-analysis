@@ -1,0 +1,3 @@
+population,order_count,on_time_delivery_rate_pct,difference_from_valid_kpi_percentage_points
+Valid orders only (KPI),132933,42.786968,0.000000
+All orders (unfiltered reference),180519,42.720711,-0.066257
